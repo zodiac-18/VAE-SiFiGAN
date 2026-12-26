@@ -93,7 +93,7 @@ If you find the code is helpful, please cite the following articles.
 
 ## Authors
 
-Development: Kenichi Ogita @ Nagoya University, Japan<br>
+Development: [Kenichi Ogita](https://zodiac-18.github.io/) @ Nagoya University, Japan<br>
 E-mail: `ogita.kenichi@g.sp.m.is.nagoya-u.ac.jp`
 
 Advisors:<br>
